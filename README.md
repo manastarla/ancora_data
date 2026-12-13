@@ -4,6 +4,8 @@ Data for *Committee-anchored online aggregation of forecast combiners* by Albert
 
 The study compares 23 forecasting methods on 34 time series. This repository includes **20 series files**, links and preparation instructions for the **14 external series**, and **2,346 test errors** covering all methods, series and seeds. You can check the reported rankings and error reductions from the error file alone.
 
+**Licensing.** The [MIT license](LICENSE-MIT.txt) applies only to the [six trajectories generated for this study](SOURCES.md#study-outputs). The test errors in [test_mse.csv](test_mse.csv) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each third-party dataset retains its own terms, as detailed in [SOURCES.md](SOURCES.md).
+
 | File | Contents |
 | --- | --- |
 | [series/](series/) | 14 series from external providers and six trajectories generated for this study |
